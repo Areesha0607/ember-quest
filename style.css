@@ -16,3 +16,11 @@ canvas{width:100%;height:100%;display:block;touch-action:none}
 #ov.hide{display:none}
 .help{color:var(--muted);font-size:.88rem;margin:10px 2px 0}
 :focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+
+/* Phones and short screens: story screens fill the whole screen and scroll */
+@media (max-width:700px),(max-height:500px){
+  #ov{position:fixed;inset:0;z-index:10;overflow-y:auto;-webkit-overflow-scrolling:touch;justify-content:flex-start;padding:32px 22px 48px;background:rgba(15,9,28,.97)}
+  #ov h2{font-size:1.5rem}
+  #ov p{font-size:1rem;line-height:1.6}
+  #ov button{margin-top:4px;flex-shrink:0}
+}
